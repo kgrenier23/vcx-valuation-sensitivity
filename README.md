@@ -1,6 +1,6 @@
 # VCX Implied Valuation Sensitivity Tool
 
-Interactive React component for analyzing VCX (10 Squared Capital Venture Fund) implied valuations across its top portfolio holdings.
+Interactive React component for analyzing VCX (Fundrise Innovation Fund) implied valuations across its top portfolio holdings.
 
 ## Features
 
